@@ -1,0 +1,414 @@
+{
+  "meta": {
+    "conferencia": "1ª CONFERÊNCIA",
+    "empresa": "MAIA MELO ENGENHARIA LTDA",
+    "periodo": "26/05/2025 a 25/06/2025",
+    "localData": "Palmas-TO, 26/08/2025",
+    "numeroProcesso": "50623.001178/2025-85",
+    "numeroMedicao": "69ª MP",
+    "protocoloSEI": "Declaração (ões) de Equipe (SEI nº 21648701), Folha (s) de Ponto Equipe (SEI nº 21648718), Admissão - Ocivaldo Leal do Nascimento (SEI nº 21649840),  Admissão - Willian e Gerisvaldo (SEI nº 21649886), e Documento administrativa e trabalhista (SEI nº 21878256)",
+    "numeroContrato": "565/2012- 23",
+    "mesReferencia": "Junho/2025",
+    "cidade": "Palmas-TO",
+    "Usuario": "Leonardo de Souza Silva",
+    "cargo": "Técnico em Secretariado",
+    "dataConferencia": "2025-08-27",
+    "observacaoGeral": "<u><b><font color=\"#000080\">1- contrato PJ:</font></b></u> <font color=\"#000080\">Nessa MP foi apresentado o contrato Paulo Sergio x Maia Melo para serviços técnico em Engenharia com valor mensal de R$ 19.411,00, datada e assinada em 01 de novembro de 2024 por prazo indeterminado. Sei n° 21643876</font> <b><u style=\"\"><font color=\"#ff0000\">(Falta a Nota fiscal e comprovante de pagamento Ref.: 05/2025)</font></u></b><hr style=\"border-right: none; border-bottom: none; border-left: none; border-top-color: rgb(204, 204, 204); margin-top: 10px; margin-bottom: 10px;\"><font color=\"#000080\" style=\"font-weight: bold;\">2-&nbsp; PROCURAÇÃO:</font> <font color=\"#000080\" style=\"\">Na MP 66ª Foi apresentada para Paulo Sérgio Carvalho Sousa datada em 28/04/2025 . Sei nº 21060544.&nbsp;</font><hr style=\"border-right: none; border-bottom: none; border-left: none; border-top-color: rgb(204, 204, 204); margin-top: 10px; margin-bottom: 10px;\"><b style=\"color: rgb(0, 0, 128);\">3- CCT (Lembrete):</b><font color=\"#000080\" style=\"\"> Na MP 62ª foi apresentada (Arquivo: Convenção coletiva SINTAPPI-PE . 2024-2025.pdf) Sei n° 20360879 do qual se baseia para aplicação dos salários e benefícios dos funcionários válida até 30/04/2025. </font><font color=\"#800080\" style=\"\">Pede-se enviar&nbsp; CCT atualizada ano 2025, assim que estiver disponível.</font><hr style=\"border-right: none; border-bottom: none; border-left: none; border-top-color: rgb(204, 204, 204); margin-top: 10px; margin-bottom: 10px;\"><font color=\"#000080\" style=\"\"><b style=\"\">4 -</b> na pasta Documento Conferência (SEI nº 21643876) - as folhas de Ponto apresentadas se referem ao período de&nbsp; período de 25/05 a 25/06/2025 - ref. a 09 funcionários. Foram consideradas as&nbsp; folhas referente ao período da medição (06 funcionários).</font><hr style=\"border-right: none; border-bottom: none; border-left: none; border-top-color: rgb(204, 204, 204); margin-top: 10px; margin-bottom: 10px;\"><b style=\"\"><font color=\"#000000\">Obs. (mantida): Pede-se, apresentar os documentos faltantes conforme destacado em cada item do Check-List (vermelho e lilás), atentando ao solicitado. Quanto aos possíveis esclarecimentos e/ou falta de documentos, favor formalizar documento/ofício da empresa direcionando-o ao fiscal administrativo do contrato, contendo dados da empresa, data e assinatura do responsável pela informação.</font></b>"
+  },
+  "itens": [
+    {
+      "id": "2d3ff709-d17d-4bb8-97c7-084bb13fcdf3",
+      "item": "Declaração",
+      "descricao": "Responsabilizar-se pelos encargos trabalhistas, previdenciários, fiscais e comerciais, resultantes da execução do Contrato, conforme dispõe o art. 71, Parágrafos 1° e 2°, da Lei n.º 8.666/93.",
+      "status": "FALTA",
+      "obs": "FALTA",
+      "qtd": "",
+      "extras": {
+        "numero_sei": "Não apresentado"
+      },
+      "sortOrder": 1756303106786,
+      "lembrete": "<br>"
+    },
+    {
+      "id": "09634532-eb23-48ce-a5c1-08e64d84b208",
+      "item": "Declaração",
+      "descricao": "Garante aos seus trabalhadores ambiente de trabalho, inclusive equipamentos e instalações, em condições adequadas ao cumprimento das normas de saúde, segurança e bem-estar no trabalho.",
+      "status": "OK",
+      "obs": "",
+      "qtd": "",
+      "extras": {
+        "numero_sei": "21878256",
+        "data_declaracao": "2025-07-07",
+        "cidade_declaracao": "Recife",
+        "uf_declaracao": "PE"
+      },
+      "sortOrder": 1756303109035,
+      "lembrete": "Na pasta:&nbsp; Item_X_Comprovante DCTFWEB Pág. 07/09"
+    },
+    {
+      "id": "64671595-8d22-4b31-a185-228c4987a88f",
+      "item": "Declaração",
+      "descricao": "Cumpre a observância dos preceitos da legislação sobre a jornada de trabalho, conforme a categoria profissional.",
+      "status": "OK",
+      "obs": "",
+      "qtd": "",
+      "extras": {
+        "numero_sei": "21878256",
+        "data_declaracao": "2025-07-07",
+        "cidade_declaracao": "Recife",
+        "uf_declaracao": "PE"
+      },
+      "sortOrder": 1756303110874,
+      "lembrete": "Na pasta:&nbsp; Item_X_Comprovante DCTFWEB Pág. 09/09"
+    },
+    {
+      "id": "71fedc9e-a27b-4414-81bb-d6452b8cdd2f",
+      "item": "Declaração",
+      "descricao": "Responsabilidade exclusiva da contratada sobre a quitação dos encargos trabalhistas e sociais decorrentes do contrato.",
+      "status": "OK",
+      "obs": "",
+      "qtd": "",
+      "extras": {
+        "numero_sei": "21878256",
+        "data_declaracao": "2025-07-07",
+        "cidade_declaracao": "Recife",
+        "uf_declaracao": "PE"
+      },
+      "sortOrder": 1756303112818,
+      "lembrete": "Na pasta:&nbsp; Item_X_Comprovante DCTFWEB Pág. 08/09"
+    },
+    {
+      "id": "9f2f6ba6-9a4c-411c-8178-460143f82fb0",
+      "item": "I",
+      "descricao": "Comprovante de inscrição no CNO",
+      "status": "OK",
+      "obs": "",
+      "qtd": "",
+      "extras": {
+        "numero_sei": "N.A Naturesa de supervisão."
+      },
+      "sortOrder": 1756303114635,
+      "lembrete": ""
+    },
+    {
+      "id": "958fb88f-4b14-4038-922e-8c06ecf603f9",
+      "item": "II",
+      "descricao": "Folhas de ponto (com relatório de horas, se aplicável)",
+      "status": "OK",
+      "obs": "",
+      "qtd": "9",
+      "extras": {
+        "numero_sei": "21878256/21648701"
+      },
+      "sortOrder": 1756303116971,
+      "lembrete": "mostra na pág. 06/09 + 10 declarações de execução de serviço referentes ao Período de 01/06/2025 a 30/06/2025 (SEI nº 21648701)"
+    },
+    {
+      "id": "4f6dd428-095f-4fd1-aa61-387f33c69517",
+      "item": "III",
+      "descricao": "Contracheques (ou recibos bancários)",
+      "status": "OK",
+      "obs": "",
+      "qtd": "9",
+      "extras": {
+        "numero_sei": "21878256",
+        "dt_pagto": "2025-07-04"
+      },
+      "sortOrder": 1756303118611,
+      "lembrete": "Amostra na pág. 07/16"
+    },
+    {
+      "id": "fdd39ee0-6364-4660-8305-32e8a8efbafe",
+      "item": "IV",
+      "descricao": "Folha de pagamento analítica",
+      "status": "OK",
+      "obs": "",
+      "qtd": "9",
+      "extras": {
+        "numero_sei": "21878256",
+        "Folha_analitica": "06/2025"
+      },
+      "sortOrder": 1756303120331,
+      "lembrete": "Amostra na pág. 02/03"
+    },
+    {
+      "id": "f1f36197-3ab8-467e-aafc-df6cb78245f3",
+      "item": "V",
+      "descricao": "Comprovante de fornecimento de transporte",
+      "status": "OK",
+      "obs": "",
+      "qtd": "9",
+      "extras": {
+        "numero_sei": "21878256",
+        "dt_assin": "2025-06-10"
+      },
+      "sortOrder": 1756303121795,
+      "lembrete": "Não optantes da Utilização do Vale - Transporte para 09 funcionários. As assinaturas em&nbsp; 02/06/2025 e 10/06/2025.&nbsp; Amostra na pág. 01/09"
+    },
+    {
+      "id": "852a7427-cbab-4bf2-bda6-efd50915f514",
+      "item": "VI",
+      "descricao": "Guia de recolhimento da Previdência Social - GPS",
+      "status": "PARCIAL",
+      "obs": "Falta apresentar o comprovante de pagamento.",
+      "qtd": "",
+      "extras": {
+        "numero_sei": "21878256",
+        "guia_venc": "2025-07-18",
+        "guia_val": "R$ 455.084,61",
+        "guia_num": "07.16.25198.8038488-7"
+      },
+      "sortOrder": 1756303123275,
+      "lembrete": "<font color=\"#000080\">DARF ref. 06/2025 R$ 455.084,61 com vencimento em 18/07/2025 foi realizado parcelamento em 60 vezes Parcela 01/60 R$ 9.104,55paga em 27/06/2025+ Guia CP Patronal R$ 2.525,69 Venc. 18/07/25 + Guia R$ 14.309,28 Venc. 18/07/25=&gt;</font>&nbsp;<font color=\"#ff0000\"> falta apresentar o comprovante de pagamento.</font><font color=\"#008000\"> CP Segurados e outras entidades e fundos, foram parcialmente compensadas.</font><hr style=\"border-right: none; border-bottom: none; border-left: none; border-top-color: rgb(204, 204, 204); margin-top: 10px; margin-bottom: 10px;\">&nbsp;<b><font color=\"#0000ff\">OBS MP anterior:</font></b><br>&nbsp;<font color=\"#800080\"><u>Apresentado as Bases de INSS e IRRF Lembrete sobre Parcelamentos:</u></font>&nbsp; <font color=\"#0000ff\">Apresentar a cada medição comprovante de pagamento mensal ou&nbsp; tabela do eCAC constando os pagamentos realizados&nbsp; até o momento da medição. Apresentar essas atualizações até a quitação das 60 parcelas. <b style=\"\">Atualmente há</b> <b style=\"\">05 (cinco) parcelamentos ref. INSS/2025:&nbsp; 1</b>- 02/2025; 2- 03/2025; 3- 04/2025 e 4- 05/2025; 5- 06/2025. Apresentar comprovantes Parcelamento&nbsp; ref. 02/2025; 03/2025 e 04/2025</font>"
+    },
+    {
+      "id": "f1db1791-95ac-41f0-86f9-5ba7b6ee8e4d",
+      "item": "VII",
+      "descricao": "Extratos de FGTS individuais",
+      "status": "OK",
+      "obs": "",
+      "qtd": "9",
+      "extras": {
+        "numero_sei": "21878256",
+        "fgts_ult": "2025-07-21",
+        "fgts_atualização": "2025-07-21",
+        "fgts_comp": "06/2025"
+      },
+      "sortOrder": 1756303124715,
+      "lembrete": ""
+    },
+    {
+      "id": "c0dd425b-60be-41e4-91e1-f590c25dac41",
+      "item": "VIII",
+      "descricao": "Relação de trabalhadores no FGTS Digital",
+      "status": "OK",
+      "obs": "",
+      "qtd": "9",
+      "extras": {
+        "numero_sei": "21878256",
+        "doc_comp": "06/2025",
+        "guia_val": "R$ 125.051,46",
+        "guia_venc": "2025-07-18",
+        "guia_pgto": "2025-08-18"
+      },
+      "sortOrder": 1756303126051,
+      "lembrete": "<font color=\"#000080\"><b>Guia detalhada Ref.: 06/2025 </b>com os 09 funcionários. <b>Amostra na pág. 10/16.&nbsp;&nbsp;</b></font>"
+    },
+    {
+      "id": "216a9608-0f01-4814-8564-1ed5cd66ea1c",
+      "item": "IX",
+      "descricao": "Guia de arrecadação de IRRF",
+      "status": "OK",
+      "obs": "",
+      "qtd": "",
+      "extras": {
+        "numero_sei": "21878256",
+        "irrf_comp": "06/2025",
+        "guia_val": "R$ 118.464,52",
+        "irrf_venc": "2025-07-18",
+        "irrf_pgto": "2025-07-24"
+      },
+      "sortOrder": 1756303127403,
+      "lembrete": "<font color=\"#000080\">Foi apresentada <b>04DARF ref.: 06/2025</b> com os devidos valores: R$118.464,52;&nbsp; R$461,87; R$4.214,79; R$995,92 todas com vencimento em 1<u>8/07/2025. <b>Foi realizado parcelamento em 60 vezes Parcela 01/60 R$ 11.921,13 paga em 24/07/2025*&nbsp;</b></u>apresentado base IRRF.</font><hr style=\"border-right: none; border-bottom: none; border-left: none; border-top-color: rgb(204, 204, 204); margin-top: 10px; margin-bottom: 10px;\"><b><font color=\"#ff0000\">&nbsp;=&gt;Falta comprovantes de pagamento das guias apresentadas nesta medição 68ª.</font></b>"
+    },
+    {
+      "id": "4e08d04b-2a23-4017-93a5-6e71e270a98f",
+      "item": "X",
+      "descricao": "Comprovante DCTFWEB",
+      "status": "PARCIAL",
+      "obs": "<font color=\"#800080\">Não foram apresentados os&nbsp; resumos de débitos e créditos.</font>",
+      "qtd": "",
+      "extras": {
+        "numero_sei": "21878256",
+        "dctf_rec": "0000050000364314047",
+        "dctf_comp": "17/07/2025 11:01:30",
+        "dctf_per": "06/2025"
+      },
+      "sortOrder": 1756303128803,
+      "lembrete": "<font color=\"#000080\">Apresentado o relatório completo da declaração <u><b>retificadora ref.&nbsp; 06/2025.</b></u></font>"
+    },
+    {
+      "id": "fa38c1ec-8fb2-458e-aab0-0c7845327bbf",
+      "item": "XI",
+      "descricao": "Comprovante de alimentação",
+      "status": "OK",
+      "obs": "",
+      "qtd": "9",
+      "extras": {
+        "numero_sei": "21878256",
+        "ali_assin": "2025-07-01"
+      },
+      "sortOrder": 1756303130500,
+      "lembrete": "<font color=\"#800080\" style=\"border-color: rgba(0, 0, 0, 0.1); outline-color: oklab(0.708 0 0 / 0.5);\">Quanto ao benefício previsto na CCT SINTAPPI-PE 2024-2025 apresentada, não há obrigatoriedade do café da manhã. É mencionado apenas sobre o auxílio alimentação na Cláusula Nona, o qual é de direito para o funcionário que recebe até R$ 2.180,00 salário&nbsp; mensal, pago em forma de Vale Refeição ao valor diário de R$22,50. Nota: se o funcionário recebe o benefício e ganha um aumento de salário, ultrapassando esse limite, continua a receber o benefício até o fim da vigência da CCT período de 01 em maio de 2024 a 30 de abril de 2025. Fica a critério da empresa o pagamento fixado aos funcionários que excedem o valor acima.&nbsp;</font><font color=\"#0000ff\" style=\"border-color: rgba(0, 0, 0, 0.1); outline-color: oklab(0.708 0 0 / 0.5);\">Informação da MP anterior: Conforme disposto,&nbsp; aplica-se aos funcionários: 1- Raissa Amorim; 2-Silvaneide Pereira ; e Wanderly Alves.&nbsp;</font>&nbsp;<font color=\"#000080\" style=\"border-color: rgba(0, 0, 0, 0.1); outline-color: oklab(0.708 0 0 / 0.5);\"><hr style=\"border-right: none; border-bottom: none; border-left: none; border-top-color: rgb(204, 204, 204); margin-top: 10px; margin-bottom: 10px;\">&lt;= na medição Foi apresentado as declarações de recebimento do Alimentação ref. ao período de 01/06 a 30/06/2025 de sete funcionários, e de dois funcionários datados em 10/06 a 30/06/2025 dos 09 funcionários ativos.&nbsp; Amostra na pág. 06/09</font>"
+    },
+    {
+      "id": "77329a45-c467-4291-a28b-3095038bfa54",
+      "item": "XII",
+      "descricao": "Comprovante de cesta básica",
+      "status": "PARCIAL",
+      "obs": "<font color=\"#000080\">&nbsp;Consta Fabio Barbosa, Raissa Amorim e silvaneide.</font>&nbsp;<font color=\"#ff0000\"><b>Não identificado recibo assinado referente aos demais funcionarios</b></font>",
+      "qtd": "3",
+      "extras": {
+        "numero_sei": "21878256",
+        "cesta_assin": "2025-05-28"
+      },
+      "sortOrder": 1756303131884,
+      "lembrete": "<br>"
+    },
+    {
+      "id": "38126301-b1af-4f7a-a33b-461b00a34d4e",
+      "item": "XIII",
+      "descricao": "Apólice de Seguro de Vida (com certificados individuais)",
+      "status": "OK",
+      "obs": "",
+      "qtd": "9",
+      "extras": {
+        "numero_sei": "21878256",
+        "apo_num": "0993.00.03226.019-0",
+        "apo_ini": "2024-08-01",
+        "apo_fim": "2025-08-01",
+        "apo_seg": "Porto Seguro"
+      },
+      "sortOrder": 1756303134691,
+      "lembrete": "<b><font color=\"#800080\">Na próxima MP 69ª&nbsp; apresentar certificados dele e Ocivaldo Leal e dos&nbsp; demais que forem admitidos.</font></b><hr style=\"border-right: none; border-bottom: none; border-left: none; border-top-color: rgb(204, 204, 204); margin-top: 10px; margin-bottom: 10px;\"><font color=\"#000080\"><b>&nbsp;</b><b style=\"\">Nesta MP 69ª, foram apresentados os certificados individuais de todos os 9 funcionarios.</b></font>"
+    },
+    {
+      "id": "05573947-cb8a-4aeb-a0e5-589b15814e0d",
+      "item": "01",
+      "descricao": "Relação dos empregados contendo nome completo, cargo, função, horário do posto, RG, CPF e RTs, se houver",
+      "status": "OK",
+      "obs": "",
+      "qtd": "10",
+      "extras": {
+        "numero_sei": "21878256",
+        "mes_ref": "06/2025"
+      },
+      "sortOrder": 1756303136228,
+      "lembrete": "<font color=\"#000080\"><b>09 funcionários CLT</b> contendo horário dos postos e indicação do técnico responsável <b>+ 01 contrato PJ (Paulo Sérgio).</b></font>"
+    },
+    {
+      "id": "015ec524-6402-4a49-8922-a9261cf66d74",
+      "item": "1)",
+      "descricao": "Carteira de Trabalho e Previdência Social (CTPS)",
+      "status": "OK",
+      "obs": "",
+      "qtd": "",
+      "extras": {
+        "nome_funcionario": "Ocivaldo Leal do Nascimento",
+        "data_admissao": "2025-05-26",
+        "numero_sei": "21878256/ 21649840",
+        "descricao_documento": "CTPS Digital"
+      },
+      "sortOrder": 1756306007871,
+      "funcionarioId": "ac2d2dac-5021-4fc8-a14a-044baf363f16",
+      "lembrete": ""
+    },
+    {
+      "id": "63515def-a939-47e2-a09d-56f7a358bffe",
+      "item": "1)",
+      "descricao": "Carteira de Trabalho e Previdência Social (CTPS)",
+      "status": "OK",
+      "obs": "",
+      "qtd": "",
+      "extras": {
+        "nome_funcionario": "William Fortunato Silva",
+        "data_admissao": "2025-06-10",
+        "numero_sei": "21878256",
+        "descricao_documento": "CTPS Digital"
+      },
+      "sortOrder": 1756306202572,
+      "funcionarioId": "87270809-f322-4c95-a584-a1565c2f309b",
+      "lembrete": ""
+    },
+    {
+      "id": "4f76ff91-d839-4e4a-a01a-332ee791e81a",
+      "item": "1)",
+      "descricao": "Carteira de Trabalho e Previdência Social (CTPS)",
+      "status": "OK",
+      "obs": "",
+      "qtd": "",
+      "extras": {
+        "nome_funcionario": "Jerisvaldo Furtunato Conceicão",
+        "data_admissao": "2025-06-10",
+        "numero_sei": "21878256",
+        "descricao_documento": "CTPS digital"
+      },
+      "sortOrder": 1756306314750,
+      "funcionarioId": "0831348e-1825-4633-9f06-2a7fa5b0fff7",
+      "lembrete": ""
+    },
+    {
+      "id": "dff35487-bbe4-4987-9a4e-9e90e6ea8030",
+      "item": "2)",
+      "descricao": "Exame médico admissional",
+      "status": "FALTA",
+      "obs": "Não apresentado Aso Admissional",
+      "qtd": "",
+      "extras": {
+        "nome_funcionario": "Ocivaldo Leal do Nascimento",
+        "data_admissao": "2025-05-26",
+        "numero_sei": "Falta",
+        "descricao_documento": ""
+      },
+      "sortOrder": 1756306007872,
+      "funcionarioId": "ac2d2dac-5021-4fc8-a14a-044baf363f16",
+      "lembrete": ""
+    },
+    {
+      "id": "46d56816-4755-44e6-89e6-b05234a7c3fb",
+      "item": "2)",
+      "descricao": "Exame médico admissional",
+      "status": "FALTA",
+      "obs": "Não apresentado ASO Admissional.",
+      "qtd": "",
+      "extras": {
+        "nome_funcionario": "William Fortunato Silva",
+        "data_admissao": "2025-06-10",
+        "numero_sei": "21878256/21649886",
+        "descricao_documento": ""
+      },
+      "sortOrder": 1756306202573,
+      "funcionarioId": "87270809-f322-4c95-a584-a1565c2f309b",
+      "lembrete": ""
+    },
+    {
+      "id": "2511b905-2e13-4c19-8f8b-428b12378db5",
+      "item": "2)",
+      "descricao": "Exame médico admissional",
+      "status": "FALTA",
+      "obs": "Não apresentado ASO Admissional",
+      "qtd": "",
+      "extras": {
+        "nome_funcionario": "Jerisvaldo Furtunato Conceicão",
+        "data_admissao": "2025-06-10",
+        "numero_sei": "Falta",
+        "descricao_documento": ""
+      },
+      "sortOrder": 1756306314751,
+      "funcionarioId": "0831348e-1825-4633-9f06-2a7fa5b0fff7",
+      "lembrete": ""
+    }
+  ],
+  "funcionarios": [],
+  "funcionariosAdmissao": [
+    {
+      "id": "ac2d2dac-5021-4fc8-a14a-044baf363f16",
+      "nome": "Ocivaldo Leal do Nascimento",
+      "dataAdmissao": "2025-05-26",
+      "expanded": false
+    },
+    {
+      "id": "87270809-f322-4c95-a584-a1565c2f309b",
+      "nome": "William Fortunato Silva",
+      "dataAdmissao": "2025-06-10",
+      "expanded": false
+    },
+    {
+      "id": "0831348e-1825-4633-9f06-2a7fa5b0fff7",
+      "nome": "Jerisvaldo Furtunato Conceicão",
+      "dataAdmissao": "2025-06-10",
+      "expanded": false
+    }
+  ],
+  "funcionariosTransferencia": []
+}
