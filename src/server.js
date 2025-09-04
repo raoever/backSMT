@@ -12,7 +12,7 @@ const app = express();
 
 // Segurança básica
 app.use(helmet());
-app.use(cors({ origin: process.env.CORS_ORIGIN?.split(",") || "*" }));
+app.use(cors());
 app.use(morgan("dev"));
 
 // Limite global de requisições
